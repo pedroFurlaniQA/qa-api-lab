@@ -1,0 +1,34 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.schemathesis/
+
+# Relatórios gerados (pytest JUnit, Robot log/report/output, k6)
+reports/
+log.html
+report.html
+output.xml
+
+# Go: binários compilados e cobertura
+*.exe
+coverage.out
+coverage.html
+api/device-cloud-mock
+api/api
+
+# Segredos e configuração local
+.env
+*.local.json
+
+# Editor / SO
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
